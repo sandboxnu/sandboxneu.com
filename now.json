@@ -36,42 +36,42 @@
       "src": "/how-we-recruit-developers",
       "status": 301,
       "headers": {
-        "Location": "https://www.notion.so/sandboxnu/How-Sandbox-Recruits-Developers-32418273b1f481e28780ecb75b8bbb83"
+        "Location": "https://sandboxnu.notion.site/how-sandbox-recruits-developers"
       }
     },
     {
       "src": "/how-we-recruit-ux-designers",
       "status": 301,
       "headers": {
-        "Location": "https://www.notion.so/sandboxnu/How-Sandbox-Recruits-UX-Designer-32418273b1f481708fd1f50e3c2cf56a"
+        "Location": "https://sandboxnu.notion.site/How-Sandbox-Recruits-UX-Designer-9a318273b1f483ecbbf58172bb3f34f4"
       }
     },
     {
       "src": "/how-we-recruit-brand-designers",
       "status": 301,
       "headers": {
-        "Location": "https://www.notion.so/sandboxnu/How-Sandbox-Recruits-Brand-Designer-32418273b1f481a4a705c3ad1a288dbb"
+        "Location": "https://sandboxnu.notion.site/How-Sandbox-Recruits-Brand-Designer-9e318273b1f48339a02681a7a6bbf893"
       }
     },
     {
       "src": "/apply/developer/form",
       "status": 301,
       "headers": {
-        "Location": "https://sandbox.fillout.com/f26developerapplication"
+        "Location": "https://sandbox.fillout.com/sp27-developer-application"
       }
     },
     {
       "src": "/apply/ux-designer/form",
       "status": 301,
       "headers": {
-        "Location": "https://sandbox.fillout.com/f26uxdesignerapplication"
+        "Location": "https://sandbox.fillout.com/s27uxdesignerapplication"
       }
     },
     {
       "src": "/apply/brand-designer/form",
       "status": 301,
       "headers": {
-        "Location": "https://sandbox.fillout.com/f26brandapplication"
+        "Location": "https://sandbox.fillout.com/s27brandapplication"
       }
     }
   ],
