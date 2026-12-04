@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/apply/designer", "destination": "https://www.sandboxnu.com/apply", "statusCode": 301 },
+    { "source": "/research", "destination": "https://forms.gle/1S6R4yxrCLjZe2d19", "statusCode": 301 },
+    { "source": "/work-with-us", "destination": "https://medium.com/@dajinchu/how-sandbox-can-help-researchers-b5dbddeecf14", "statusCode": 301 },
+    { "source": "/how-we-recruit-developers", "destination": "https://sandboxnu.notion.site/how-sandbox-recruits-developers", "statusCode": 301 },
+    { "source": "/how-we-recruit-ux-designers", "destination": "https://sandboxnu.notion.site/How-Sandbox-Recruits-UX-Designer-9a318273b1f483ecbbf58172bb3f34f4", "statusCode": 301 },
+    { "source": "/how-we-recruit-brand-designers", "destination": "https://sandboxnu.notion.site/How-Sandbox-Recruits-Brand-Designer-9e318273b1f48339a02681a7a6bbf893", "statusCode": 301 },
+    { "source": "/apply/developer/form", "destination": "https://sandbox.fillout.com/sp27-developer-application", "statusCode": 301 },
+    { "source": "/apply/ux-designer/form", "destination": "https://sandbox.fillout.com/s27uxdesignerapplication", "statusCode": 301 },
+    { "source": "/apply/brand-designer/form", "destination": "https://sandbox.fillout.com/s27brandapplication", "statusCode": 301 }
+  ]
+}
